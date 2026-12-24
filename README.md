@@ -19,3 +19,9 @@ A curated repository of practical exercises, case-study deliverables, drafts, an
 ├── assets/                # Supporting graphics, spreadsheets, and reference sheets
 ├── notes/                 # Briefs, checklists, and post-task reflections
 └── README.md
+
+## Releases, Deployments & Packages
+
+- **Releases:** Versioned snapshots of finalized deliverables (`v1.0.0`, `v1.1.0`).
+- **Deployments:** Static preview or published showcase builds tracked via repository deployments.
+- **Packages:** Reusable templates, checklists, or asset bundles published for reference.
